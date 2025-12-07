@@ -1,6 +1,6 @@
 # Secure Election Portal (POC)
 
-A secure, modular election management system migrated from Django to a modern **FastAPI (Backend)** + **PyQt6 (Desktop Frontend)** architecture.
+A secure, modular election management system with modern **FastAPI (Backend)** + **PyQt6 (Desktop Frontend)** architecture.
 
 ## 🚀 Overview
 
