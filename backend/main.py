@@ -37,4 +37,3 @@ app.include_router(auth.router, prefix=f"{settings.API_V1_STR}/auth", tags=["aut
 app.include_router(interface_a.router, prefix=f"{settings.API_V1_STR}/interface_a", tags=["interface_a"])
 app.include_router(interface_b.router, prefix=f"{settings.API_V1_STR}/interface_b", tags=["interface_b"])
 app.include_router(interface_c.router, prefix=f"{settings.API_V1_STR}/interface_c", tags=["interface_c"])
-
