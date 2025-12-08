@@ -9,4 +9,5 @@ python-multipart>=0.0.9
 cryptography>=42.0.0
 requests>=2.31.0
 PyQt6>=6.6.1
+PyQt6-Fluent-Widgets>=1.5.0
 nuitka>=2.0
